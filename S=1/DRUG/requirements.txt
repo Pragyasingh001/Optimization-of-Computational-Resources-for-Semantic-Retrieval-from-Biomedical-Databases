@@ -1,0 +1,15 @@
+httpx
+torch>=2.4
+transformers>=4.50.0
+accelerate
+huggingface_hub
+kneed
+numpy
+pandas
+matplotlib
+scipy
+psutil
+bitsandbytes>=0.43; sys_platform != "darwin"
+tabulate
+torchvision
+jinja2>=3.1.6
