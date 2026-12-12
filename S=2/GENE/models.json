@@ -1,0 +1,21 @@
+{
+  "note": "16 SLMs used in this project (BioMedLM and medgemma-1.5-4b-it excluded: BioMedLM's 1024-token context is too small for these prompts, medgemma-1.5-4b-it is gated/unavailable).",
+  "models": [
+    {"id": "microsoft/MediPhi-Instruct"},
+    {"id": "microsoft/MediPhi-MedWiki"},
+    {"id": "microsoft/MediPhi-PubMed"},
+    {"id": "microsoft/MediPhi-MedCode"},
+    {"id": "google/medgemma-4b-it", "note": "gated: accept licence"},
+    {"id": "UCSC-VLAA/MedReason-8B", "max_new_tokens": 2048, "note": "reasoning model: allowed longer output"},
+    {"id": "microsoft/MediPhi-Clinical"},
+    {"id": "InfiX-ai/InfiMed-RL-3B", "note": "CHECK id"},
+    {"id": "AdaptLLM/biomed-Qwen2.5-VL-3B-Instruct"},
+    {"id": "InfiX-ai/InfiMed-SFT-3B", "note": "CHECK id"},
+    {"id": "BioMistral/BioMistral-7B"},
+    {"id": "m42-health/Llama3-Med42-8B", "note": "gated: accept licence"},
+    {"id": "ncbi/Gene-R1", "note": "CHECK id (user list says Gene-R1-3B)"},
+    {"id": "FreedomIntelligence/Apollo-2B", "note": "CHECK id (may be Apollo2-2B)"},
+    {"id": "AdaptLLM/medicine-chat"},
+    {"id": "Qwen/Qwen3-4B-Instruct-2507", "note": "non-biomedical control"}
+  ]
+}
